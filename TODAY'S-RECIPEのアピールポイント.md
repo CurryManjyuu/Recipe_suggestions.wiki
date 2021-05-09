@@ -1,4 +1,4 @@
-# TODAY'S RECIPE 夕食何にするか迷った時に使えるアプリ
+# TODAY'S RECIPE 
 
 ## 製品概要
 ### テーマ
