@@ -1,7 +1,7 @@
 # TODAY'S RECIPE 
 
 ## 製品概要
-![アプリのイメージ画像](https://github.com/CurryManjyuu/Recipe_suggestions/wiki/images/recipeimage.png)
+![アプリのイメージ画像](https://github.com/CurryManjyuu/Recipe_suggestions/wiki/images/wiki_image.png)
 ### テーマ
 **COOKING x TECH**
 ### 背景(製品開発のきっかけ、課題等)
