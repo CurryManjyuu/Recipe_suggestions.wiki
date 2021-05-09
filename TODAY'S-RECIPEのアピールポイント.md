@@ -31,7 +31,6 @@
 
 - Backend
   - Flask
-  - FireBase
  
 - Fronted
   - Vue.js
